@@ -45,3 +45,7 @@ For copying non `.ts` files to necessary places. Uses Gulp.
 
 - **npm run clean-builds:**
 For clearing build directory for a fresh build.
+
+## Automated Build 🧪 and Deployment ✅
+
+Will be updated soon
