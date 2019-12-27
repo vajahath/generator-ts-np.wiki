@@ -16,11 +16,32 @@ For contributing guidelines, see this [READEME.md](https://github.com/vajahath/g
 ? Licence year? (defaults to current year) 2019
 ? What is your Twitter username? (for scaffolding README) sdf
 ```
-**Your npm scope:**
+- **Your npm scope:**
 Your package will be published under this scope. So you can install it like `npm install @scope/your-package`. Learn more about scopes [here](https://docs.npmjs.com/misc/scope).
 
-**Your GitHub scope:**
+- **Your GitHub scope:**
 Mostly this is your GitHub username. So you can publish this package to [GitHub Package Registry](https://github.com/features/packages) later. [See how to configure it](---). You can publish the same package to npm and GitHub at the same time. But remember to be consistent. That is why this generator 💝.
 
-**Compatible node versions spec:**
+- **Compatible node versions spec:**
 Defines which version of node can run your package.
+
+## Some npm scripts and their uses
+
+**Featured command 🌟 `npm test`**: It is the right combination of all other commands.
+
+You don't usually want to use the following scripts directly. But if you need, you can. (These are actually consumed by the other scripts like `npm run build` or `test`)
+
+- **npm run src-build:**
+Build source files in `/src` and produces `/dist`.
+
+- **npm run tests-build:**
+Build test files `/tests` and produces `/tests-dist`.
+
+- **npm run rescope:**
+Used for automated deployment by GitHub Actions. Uses [npm-scope-prefixer](https://www.npmjs.com/package/@vaju/npm-scope-prefixer).
+
+- **npm run copy-assets:**
+For copying non `.ts` files to necessary places. Uses Gulp.
+
+- **npm run clean-builds:**
+For clearing build directory for a fresh build.
