@@ -48,4 +48,15 @@ For clearing build directory for a fresh build.
 
 ## Automated Build 🧪 and Deployment ✅
 
-Will be updated soon
+### Build
+
+* Rename `.github/workflows/Build.yml_disabled` to `.github/workflows/Build.yml`
+* Edit the file if required
+* Commit and push
+
+### Deploy
+
+* Rename `.github/workflows/Deploy.yml_disabled` to `.github/workflows/Deploy.yml`
+* Edit the file if required
+* Go to your **repository** settings and add [GitHub token](https://github.com/settings/tokens) and [NPM tokens](https://docs.npmjs.com/creating-and-viewing-authentication-tokens) to your repository secrets. Note that these tokens must have publish rights.
+* For releasing(deploying) a new version, go to releases and publish a new release. The deploy action will automatically start.
